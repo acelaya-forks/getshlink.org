@@ -6,7 +6,7 @@ import { defineConfig } from 'astro/config';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://shlink.io',
+  site: 'https://getshlink.org',
   outDir: './build',
   integrations: [sitemap(), react(), expressiveCode(), mdx()],
 

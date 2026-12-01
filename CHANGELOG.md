@@ -4,6 +4,24 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com), and this project adheres to [Semantic Versioning](https://semver.org).
 
+## [7.31.1] - 2026-12-01
+### Added
+* *Nothing*
+
+### Changed
+* Change links from shlink.io to getshlink.org
+* Update dependencies
+
+### Deprecated
+* *Nothing*
+
+### Removed
+* *Nothing*
+
+### Fixed
+* *Nothing*
+
+
 ## [7.31.0] - 2026-11-22
 ### Added
 * Document new Matomo capabilities around custom dimensions.
@@ -246,7 +264,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 ## [7.21.0] - 2025-04-21
 ### Added
 * Document changes in shlink-web-client 4.4.0
-* [#897](https://github.com/shlinkio/shlink.io/issues/897) Document support for Valkey as an alternative to Redis
+* [#897](https://github.com/shlinkio/getshlink.org/issues/897) Document support for Valkey as an alternative to Redis
 
 ### Changed
 * *Nothing*
@@ -331,7 +349,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 
 ## [7.18.0] - 2025-03-10
 ### Added
-* [#877](https://github.com/shlinkio/shlink.io/issues/877) Add docs for integration with https://github.com/inukiwi/PowerToysRun-Shlink
+* [#877](https://github.com/shlinkio/getshlink.org/issues/877) Add docs for integration with https://github.com/inukiwi/PowerToysRun-Shlink
 
 ### Changed
 * Update to React 19
@@ -348,7 +366,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 
 ## [7.17.0] - 2025-02-12
 ### Added
-* Add link to new dedicated JS SDK documentation in https://js-sdk.shlink.io.
+* Add link to new dedicated JS SDK documentation in https://js-sdk.getshlink.org.
 
 ### Changed
 * Update to Astro 5.2
@@ -366,7 +384,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 
 ## [7.16.0] - 2024-12-30
 ### Added
-* [#835](https://github.com/shlinkio/shlink.io/issues/835) Add links to integration docs for Dropshare and Shortshare.
+* [#835](https://github.com/shlinkio/getshlink.org/issues/835) Add links to integration docs for Dropshare and Shortshare.
 
 ### Changed
 * Update to Astro 5.1
@@ -711,7 +729,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 ## [7.4.0] - 2024-01-30
 ### Added
 * Update documentation around shlink-web-client, to reflect changes from v4.0.0
-* [#477](https://github.com/shlinkio/shlink.io/issues/477) Add icon to external links in docs menus
+* [#477](https://github.com/shlinkio/getshlink.org/issues/477) Add icon to external links in docs menus
 
 ### Changed
 * Update other dependencies
@@ -765,7 +783,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 
 ## [7.1.0] - 2023-11-25
 ### Added
-* [#475](https://github.com/shlinkio/shlink.io/issues/475) Document how to integrate and send visits to Matomo.
+* [#475](https://github.com/shlinkio/getshlink.org/issues/475) Document how to integrate and send visits to Matomo.
 * Document features introduced in Shlink 3.7.0.
 
 ### Changed
@@ -838,8 +856,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 * *Nothing*
 
 ### Changed
-* [#421](https://github.com/shlinkio/shlink.io/issues/421) Migrate from Next.js to Astro
-* [#380](https://github.com/shlinkio/shlink.io/issues/380) Migrate from Jest to vitest
+* [#421](https://github.com/shlinkio/getshlink.org/issues/421) Migrate from Next.js to Astro
+* [#380](https://github.com/shlinkio/getshlink.org/issues/380) Migrate from Jest to vitest
 * Use `typed.js` directly and remove `react-typed`, as it still requires react 16.
 
 ### Deprecated
@@ -906,7 +924,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 
 ## [6.49.0] - 2023-07-09
 ### Added
-* [#354](https://github.com/shlinkio/shlink.io/issues/354) Improve health endpoint docs.
+* [#354](https://github.com/shlinkio/getshlink.org/issues/354) Improve health endpoint docs.
 
 ### Changed
 * *Nothing*
@@ -940,7 +958,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 
 ## [6.47.0] - 2023-05-28
 ### Added
-* [#322](https://github.com/shlinkio/shlink.io/issues/322) Add link to PHP SDK documentation.
+* [#322](https://github.com/shlinkio/getshlink.org/issues/322) Add link to PHP SDK documentation.
 
 ### Changed
 * *Nothing*
@@ -957,7 +975,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 
 ## [6.46.0] - 2023-05-23
 ### Added
-* [#352](https://github.com/shlinkio/shlink.io/issues/352) Document changes introduced in Shlink 3.6.0.
+* [#352](https://github.com/shlinkio/getshlink.org/issues/352) Document changes introduced in Shlink 3.6.0.
 
 ### Changed
 * Update dependencies, including Next.js 13.4
@@ -1045,10 +1063,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 ### Added
 * Documented support for redirect statuses `308` and `307`.
 * Documented openswoole-specific env-vars.
-* [#342](https://github.com/shlinkio/shlink.io/issues/342) Documented device-specific redirects.
+* [#342](https://github.com/shlinkio/getshlink.org/issues/342) Documented device-specific redirects.
 
 ### Changed
-* [#340](https://github.com/shlinkio/shlink.io/issues/340) Replaced references to `doma.in` by `s.test`.
+* [#340](https://github.com/shlinkio/getshlink.org/issues/340) Replaced references to `doma.in` by `s.test`.
 
 ### Deprecated
 * *Nothing*
@@ -1096,8 +1114,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 
 ## [6.40.0] - 2022-12-29
 ### Added
-* [#330](https://github.com/shlinkio/shlink.io/issues/330) Added mermaid integration to render charts and graphs. Used to illustrate the integration with mercure.
-* [#332](https://github.com/shlinkio/shlink.io/issues/332) Documented features introduced in Shlink 3.4.0.
+* [#330](https://github.com/shlinkio/getshlink.org/issues/330) Added mermaid integration to render charts and graphs. Used to illustrate the integration with mercure.
+* [#332](https://github.com/shlinkio/getshlink.org/issues/332) Documented features introduced in Shlink 3.4.0.
 
 ### Changed
 * *Nothing*
@@ -1114,7 +1132,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 
 ## [6.39.0] - 2022-11-17
 ### Added
-* [#328](https://github.com/shlinkio/shlink.io/issues/328) Added link to mastodon profile.
+* [#328](https://github.com/shlinkio/getshlink.org/issues/328) Added link to mastodon profile.
 
 ### Changed
 * Updated to Next 13
@@ -1183,8 +1201,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 
 ## [6.37.0] - 2022-09-18
 ### Added
-* [#315](https://github.com/shlinkio/shlink.io/issues/315) Documented support for RoadRunner.
-* [#316](https://github.com/shlinkio/shlink.io/issues/316) Documented support for trailing slashes in short URLs.
+* [#315](https://github.com/shlinkio/getshlink.org/issues/315) Documented support for RoadRunner.
+* [#316](https://github.com/shlinkio/getshlink.org/issues/316) Documented support for trailing slashes in short URLs.
 * Documented `INITIAL_API_KEY` env var.
 * Documented `SKIP_INITIAL_GEOLITE_DOWNLOAD` env var.
 
@@ -1240,7 +1258,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 ## [6.35.0] - 2022-08-04
 ### Added
 * Documented support on redis pub/sub for real-time updates.
-* [#312](https://github.com/shlinkio/shlink.io/issues/312) Documented multi-segment custom slugs.
+* [#312](https://github.com/shlinkio/getshlink.org/issues/312) Documented multi-segment custom slugs.
 
 ### Changed
 * *Nothing*
@@ -1303,7 +1321,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 * *Nothing*
 
 ### Fixed
-* [#273](https://github.com/shlinkio/shlink.io/pull/273) Fixed screenshots for Short Menu integration.
+* [#273](https://github.com/shlinkio/getshlink.org/pull/273) Fixed screenshots for Short Menu integration.
 * Fixed dependency install in CI
 
 
@@ -1344,9 +1362,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 
 ## [6.32.0] - 2022-03-21
 ### Added
-* [#296](https://github.com/shlinkio/shlink.io/issues/296) Updated to fontawesome 6.1
-* [#295](https://github.com/shlinkio/shlink.io/issues/295) Updated to bootstrap 5.1
-* [#291](https://github.com/shlinkio/shlink.io/issues/291) Automated generation of sitemap and robots.txt files.
+* [#296](https://github.com/shlinkio/getshlink.org/issues/296) Updated to fontawesome 6.1
+* [#295](https://github.com/shlinkio/getshlink.org/issues/295) Updated to bootstrap 5.1
+* [#291](https://github.com/shlinkio/getshlink.org/issues/291) Automated generation of sitemap and robots.txt files.
 
 ### Changed
 * *Nothing*
@@ -1363,7 +1381,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 
 ## [6.31.0] - 2022-02-19
 ### Added
-* [#292](https://github.com/shlinkio/shlink.io/issues/292) Added emojis to features.
+* [#292](https://github.com/shlinkio/getshlink.org/issues/292) Added emojis to features.
 
 ### Changed
 * Updated dependencies
@@ -1397,10 +1415,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 
 ## [6.30.0] - 2022-01-31
 ### Added
-* [#283](https://github.com/shlinkio/shlink.io/issues/283) Added warning noticing installation tool has to be run from Shlink's root folder.
-* [#285](https://github.com/shlinkio/shlink.io/issues/285) Documented deprecated webhooks.
-* [#286](https://github.com/shlinkio/shlink.io/issues/286) Grouped env vars by context, and added deep-linking to specific groups when relevant.
-* [#281](https://github.com/shlinkio/shlink.io/issues/281) Documented Shlink architecture.
+* [#283](https://github.com/shlinkio/getshlink.org/issues/283) Added warning noticing installation tool has to be run from Shlink's root folder.
+* [#285](https://github.com/shlinkio/getshlink.org/issues/285) Documented deprecated webhooks.
+* [#286](https://github.com/shlinkio/getshlink.org/issues/286) Grouped env vars by context, and added deep-linking to specific groups when relevant.
+* [#281](https://github.com/shlinkio/getshlink.org/issues/281) Documented Shlink architecture.
 
 ### Changed
 * *Nothing*
@@ -1417,7 +1435,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 
 ## [6.29.0] - 2022-01-30
 ### Added
-* [#278](https://github.com/shlinkio/shlink.io/issues/278) Documented installer tool.
+* [#278](https://github.com/shlinkio/getshlink.org/issues/278) Documented installer tool.
 
 ### Changed
 * *Nothing*
@@ -1429,13 +1447,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 * *Nothing*
 
 ### Fixed
-* [#267](https://github.com/shlinkio/shlink.io/issues/267) Fixed linting by migrating to Next.js recommended rules.
-* [#279](https://github.com/shlinkio/shlink.io/issues/279) Documented missing mention to the requirement of installing the corresponding pdo variation for the database of your choice.
+* [#267](https://github.com/shlinkio/getshlink.org/issues/267) Fixed linting by migrating to Next.js recommended rules.
+* [#279](https://github.com/shlinkio/getshlink.org/issues/279) Documented missing mention to the requirement of installing the corresponding pdo variation for the database of your choice.
 
 
 ## [6.28.0] - 2022-01-28
 ### Added
-* [#267](https://github.com/shlinkio/shlink.io/issues/267) Updated docs to fulfil Shlink 3.0.0.
+* [#267](https://github.com/shlinkio/getshlink.org/issues/267) Updated docs to fulfil Shlink 3.0.0.
 
 ### Changed
 * *Nothing*
@@ -1452,7 +1470,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 
 ## [6.27.0] - 2021-12-26
 ### Added
-* [#271](https://github.com/shlinkio/shlink.io/issues/271) Enhanced multi-domain docs explaining the steps that need to be performed outside of Shlink.
+* [#271](https://github.com/shlinkio/getshlink.org/issues/271) Enhanced multi-domain docs explaining the steps that need to be performed outside of Shlink.
 
 ### Changed
 * *Nothing*
@@ -1481,7 +1499,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 * *Nothing*
 
 ### Fixed
-* [#269](https://github.com/shlinkio/shlink.io/issues/269) Fixed link to image used when sharing on Twitter.
+* [#269](https://github.com/shlinkio/getshlink.org/issues/269) Fixed link to image used when sharing on Twitter.
 
 
 ## [6.26.1] - 2021-12-21
@@ -1520,12 +1538,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 
 ## [6.25.0] - 2021-12-12
 ### Added
-* [#253](https://github.com/shlinkio/shlink.io/issues/253) Documented how to import from YOURLS.
+* [#253](https://github.com/shlinkio/getshlink.org/issues/253) Documented how to import from YOURLS.
 * Documented new not-found redirect env vars that deprecate existing ones.
-* [#259](https://github.com/shlinkio/shlink.io/issues/259) Documented new IS_HTTPS_ENABLED env var.
-* [#261](https://github.com/shlinkio/shlink.io/issues/261) Documented how to integrate with a RabbitMQ instance.
-* [#252](https://github.com/shlinkio/shlink.io/issues/252) Explained considerations when using multiple domains.
-* [#258](https://github.com/shlinkio/shlink.io/issues/258) Documented support for openswoole, and recommended using it over regular swoole.
+* [#259](https://github.com/shlinkio/getshlink.org/issues/259) Documented new IS_HTTPS_ENABLED env var.
+* [#261](https://github.com/shlinkio/getshlink.org/issues/261) Documented how to integrate with a RabbitMQ instance.
+* [#252](https://github.com/shlinkio/getshlink.org/issues/252) Explained considerations when using multiple domains.
+* [#258](https://github.com/shlinkio/getshlink.org/issues/258) Documented support for openswoole, and recommended using it over regular swoole.
 
 ### Changed
 * *Nothing*
@@ -1559,8 +1577,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 
 ## [6.24.0] - 2021-11-21
 ### Added
-* [#248](https://github.com/shlinkio/shlink.io/issues/248) Added PSShlink to the list of apps.
-* [#249](https://github.com/shlinkio/shlink.io/issues/249) Documented "Email Tracking" feature.
+* [#248](https://github.com/shlinkio/getshlink.org/issues/248) Added PSShlink to the list of apps.
+* [#249](https://github.com/shlinkio/getshlink.org/issues/249) Documented "Email Tracking" feature.
 
 ### Changed
 * *Nothing*
@@ -1577,13 +1595,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 
 ## [6.23.0] - 2021-10-31
 ### Added
-* [#212](https://github.com/shlinkio/shlink.io/issues/212) Documented how to solve issues with CORS when using mercure >=0.11
-* [#229](https://github.com/shlinkio/shlink.io/issues/229) Documented how to solve issues with CORS when using mercure >=0.11
+* [#212](https://github.com/shlinkio/getshlink.org/issues/212) Documented how to solve issues with CORS when using mercure >=0.11
+* [#229](https://github.com/shlinkio/getshlink.org/issues/229) Documented how to solve issues with CORS when using mercure >=0.11
 
 ### Changed
 * Moved ci workflow to external repo and reused
 * Updated to node 16.15
-* [#244](https://github.com/shlinkio/shlink.io/issues/244) Updated to Next.js 12.
+* [#244](https://github.com/shlinkio/getshlink.org/issues/244) Updated to Next.js 12.
 
 ### Deprecated
 * *Nothing*
@@ -1592,7 +1610,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 * *Nothing*
 
 ### Fixed
-* [#235](https://github.com/shlinkio/shlink.io/issues/235) Fixed sass deprecation warning.
+* [#235](https://github.com/shlinkio/getshlink.org/issues/235) Fixed sass deprecation warning.
 
 
 ## [6.22.0] - 2021-10-10
@@ -1637,7 +1655,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 ## [6.20.0] - 2021-08-04
 ### Added
 * Documented extra path forwarding feature.
-* [#227](https://github.com/shlinkio/shlink.io/issues/227) Documented domain-specific "not found" redirects.
+* [#227](https://github.com/shlinkio/getshlink.org/issues/227) Documented domain-specific "not found" redirects.
 
 ### Changed
 * *Nothing*
@@ -1657,8 +1675,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 * *Nothing*
 
 ### Changed
-* [#223](https://github.com/shlinkio/shlink.io/issues/223) Updated dependencies, including Next.js to v11.
-* [#225](https://github.com/shlinkio/shlink.io/issues/225) Documented `errorCorrection` param for QR codes.
+* [#223](https://github.com/shlinkio/getshlink.org/issues/223) Updated dependencies, including Next.js to v11.
+* [#225](https://github.com/shlinkio/getshlink.org/issues/225) Documented `errorCorrection` param for QR codes.
 
 ### Deprecated
 * *Nothing*
@@ -1672,9 +1690,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 
 ## [6.18.0] - 2021-05-30
 ### Added
-* [#220](https://github.com/shlinkio/shlink.io/issues/220) Documented new ways to pre-configure servers in shlink-web-client after v3.2.0
-* [#216](https://github.com/shlinkio/shlink.io/issues/216) Documented `ENABLE_PERIODIC_VISIT_LOCATE` env var for docker container.
-* [#218](https://github.com/shlinkio/shlink.io/issues/218) Documented how bot detection works in Shlink v2.7.0.
+* [#220](https://github.com/shlinkio/getshlink.org/issues/220) Documented new ways to pre-configure servers in shlink-web-client after v3.2.0
+* [#216](https://github.com/shlinkio/getshlink.org/issues/216) Documented `ENABLE_PERIODIC_VISIT_LOCATE` env var for docker container.
+* [#218](https://github.com/shlinkio/getshlink.org/issues/218) Documented how bot detection works in Shlink v2.7.0.
 
 ### Changed
 * *Nothing*
@@ -1708,7 +1726,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 
 ## [6.17.0] - 2021-05-23
 ### Added
-* [#215](https://github.com/shlinkio/shlink.io/issues/215) Documented new tracking capabilities introduced in Shlink v2.6.0.
+* [#215](https://github.com/shlinkio/getshlink.org/issues/215) Documented new tracking capabilities introduced in Shlink v2.6.0.
 
 ### Changed
 * *Nothing*
@@ -1777,11 +1795,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 
 ## [6.15.0] - 2021-02-11
 ### Added
-* [#195](https://github.com/shlinkio/shlink.io/issues/195) Documented `title` feature introduced in Shlink v2.6.0.
-* [#196](https://github.com/shlinkio/shlink.io/issues/196) Documented how to import links from a CSV file.
-* [#197](https://github.com/shlinkio/shlink.io/issues/197) Documented `margin` prop for QR codes.
-* [#201](https://github.com/shlinkio/shlink.io/issues/201) Documented how Shlink tracks visits and its considerations.
-* [#203](https://github.com/shlinkio/shlink.io/issues/203) Documented special redirects.
+* [#195](https://github.com/shlinkio/getshlink.org/issues/195) Documented `title` feature introduced in Shlink v2.6.0.
+* [#196](https://github.com/shlinkio/getshlink.org/issues/196) Documented how to import links from a CSV file.
+* [#197](https://github.com/shlinkio/getshlink.org/issues/197) Documented `margin` prop for QR codes.
+* [#201](https://github.com/shlinkio/getshlink.org/issues/201) Documented how Shlink tracks visits and its considerations.
+* [#203](https://github.com/shlinkio/getshlink.org/issues/203) Documented special redirects.
 
 ### Changed
 * *Nothing*
@@ -1818,7 +1836,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 * *Nothing*
 
 ### Changed
-* [#187](https://github.com/shlinkio/shlink.io/issues/187) Improved CORS-related docs.
+* [#187](https://github.com/shlinkio/getshlink.org/issues/187) Improved CORS-related docs.
 
 ### Deprecated
 * *Nothing*
@@ -1827,7 +1845,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 * *Nothing*
 
 ### Fixed
-* [#188](https://github.com/shlinkio/shlink.io/issues/188) Fixed anchor links when they are dynamically loaded.
+* [#188](https://github.com/shlinkio/getshlink.org/issues/188) Fixed anchor links when they are dynamically loaded.
 
 
 ## [6.14.1] - 2021-01-19
@@ -1878,12 +1896,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 * *Nothing*
 
 ### Fixed
-* [#181](https://github.com/shlinkio/shlink.io/issues/181) Fixed shlink-web-client video for some devices, and added placeholder image for others.
+* [#181](https://github.com/shlinkio/getshlink.org/issues/181) Fixed shlink-web-client video for some devices, and added placeholder image for others.
 
 
 ## [6.13.0] - 2021-01-02
 ### Added
-* [#157](https://github.com/shlinkio/shlink.io/issues/157) Documented some minor features, like QR codes, `X-Request-Id` and query params forwarding.
+* [#157](https://github.com/shlinkio/getshlink.org/issues/157) Documented some minor features, like QR codes, `X-Request-Id` and query params forwarding.
 
 ### Changed
 * *Nothing*
@@ -1900,11 +1918,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), and this 
 
 ## [6.12.0] - 2020-12-22
 ### Added
-* [#142](https://github.com/shlinkio/shlink.io/issues/142) Documented how to troubleshoot the most common issues.
-* [#179](https://github.com/shlinkio/shlink.io/issues/179) Added collapsible menu to docs.
+* [#142](https://github.com/shlinkio/getshlink.org/issues/142) Documented how to troubleshoot the most common issues.
+* [#179](https://github.com/shlinkio/getshlink.org/issues/179) Added collapsible menu to docs.
 
 ### Changed
-* [#174](https://github.com/shlinkio/shlink.io/issues/174) Updated shlink-web-client video, using a v3 recording.
+* [#174](https://github.com/shlinkio/getshlink.org/issues/174) Updated shlink-web-client video, using a v3 recording.
 
 ### Deprecated
 * *Nothing*

@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 # Host
-Host: https://shlink.io
+Host: https://getshlink.org
 
 # Sitemaps
-Sitemap: https://shlink.io/sitemap-index.xml
+Sitemap: https://getshlink.org/sitemap-index.xml
