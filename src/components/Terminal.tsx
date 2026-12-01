@@ -10,11 +10,11 @@ interface IStrings {
 const prompt = '{<span class="yellow">15:32</span>} <span class="black">~$</span>';
 const strings: IStrings = {
   cli: [
-    `\`${prompt}\` ^100 shlink short-url:generate https://shlink.io ^500 ` +
-      '`<br>Processed URL: <span class="green">https://shlink.io</span>' +
+    `\`${prompt}\` ^100 shlink short-url:generate https://getshlink.org ^500 ` +
+      '`<br>Processed URL: <span class="green">https://getshlink.org</span>' +
       '<br>Generated URL: <span class="green">https://s.test/rY9k</span>' +
       `<br>${prompt}\` ^200 shlink short-url:parse rY9k ^250 ` +
-      '`<br>Long URL: <span class="green">https://shlink.io</span>' +
+      '`<br>Long URL: <span class="green">https://getshlink.org</span>' +
       `<br>${prompt}\` ^200 shlink short-url:visits rY9k ^250 ` +
       '`<br>+---------+------+------------+---------+' +
       '<br>| <span class="green">Referer</span> | <span class="green">Date</span> | <span class="green">User agent</span> | <span class="green">Country</span> |' +
@@ -25,12 +25,12 @@ const strings: IStrings = {
       '<br><span class="black">Accept:</span> application/json' +
       '<br><span class="black">X-Api-Key:</span> `f3713597-8b14-4144-a49c-b26eb6e06b09`' +
       '<br>' +
-      '<br>`{ <span class="black">"longUrl"</span>: <span class="green">"https://shlink.io"</span> }` ^500' +
+      '<br>`{ <span class="black">"longUrl"</span>: <span class="green">"https://getshlink.org"</span> }` ^500' +
       '<br>' +
       '<br>`{' +
       '<br>&nbsp;&nbsp;<span class="black">"shortCode"</span>: <span class="green">"rY9k"</span>,' +
       '<br>&nbsp;&nbsp;<span class="black">"shortUrl"</span>: <span class="green">"https://s.test/rY9k"</span>,' +
-      '<br>&nbsp;&nbsp;<span class="black">"longUrl"</span>: <span class="green">"https://shlink.io"</span>,' +
+      '<br>&nbsp;&nbsp;<span class="black">"longUrl"</span>: <span class="green">"https://getshlink.org"</span>,' +
       '<br>&nbsp;&nbsp;<span class="black">"dateCreated"</span>: <span class="green">"2016-05-02T17:49:53+02:00"</span>,' +
       '<br>&nbsp;&nbsp;<span class="black">"visitsSummary"</span>: {},' +
       '<br>&nbsp;&nbsp;<span class="black">"tags"</span>: [],' +
