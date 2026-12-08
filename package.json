@@ -8,7 +8,7 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "https://github.com/shlinkio/getshlink.org"
+    "url": "https://github.com/getshlink/getshlink.org"
   },
   "scripts": {
     "cs": "node --run lint && node --run format:check",

@@ -1,17 +1,17 @@
 # getshlink.org
 
-[![Build Status](https://img.shields.io/github/actions/workflow/status/shlinkio/getshlink.org/ci.yml?branch=main&logo=github&style=flat-square)](https://github.com/shlinkio/getshlink.org/actions/workflows/ci.yml?query=workflow%3A%22Continuous+integration%22)
-[![GitHub tag](https://img.shields.io/github/tag/shlinkio/getshlink.org.svg?style=flat-square)](https://github.com/shlinkio/getshlink.org/releases/latest)
-[![GitHub license](https://img.shields.io/github/license/shlinkio/getshlink.org.svg?style=flat-square)](https://github.com/shlinkio/getshlink.org/blob/main/LICENSE)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/getshlink/getshlink.org/ci.yml?branch=main&logo=github&style=flat-square)](https://github.com/getshlink/getshlink.org/actions/workflows/ci.yml?query=workflow%3A%22Continuous+integration%22)
+[![GitHub tag](https://img.shields.io/github/tag/getshlink/getshlink.org.svg?style=flat-square)](https://github.com/getshlink/getshlink.org/releases/latest)
+[![GitHub license](https://img.shields.io/github/license/getshlink/getshlink.org.svg?style=flat-square)](https://github.com/getshlink/getshlink.org/blob/main/LICENSE)
 [![Paypal Donate](https://img.shields.io/badge/Donate-paypal-blue.svg?style=flat-square&logo=paypal&colorA=cccccc)](https://slnk.to/donate)
 
-This is [shlink](https://getshlink.org)'s project website. A statically built site, created with [next.js](https://nextjs.org/).
+This is [shlink](https://getshlink.org)'s project website. A statically built site, created with [Astro](https://astro.build/).
 
 ## Run it locally
 
 In order to run this project locally, follow these steps:
 
-* Clone the repo: `git clone https://github.com/shlinkio/getshlink.org`.
+* Clone the repo: `git clone https://github.com/getshlink/getshlink.org`.
 * With `docker compose`:
     * Copy `docker-compose.override.yml.dist` to `docker-compose.override.yml`.
     * Run project: `docker compose up`.

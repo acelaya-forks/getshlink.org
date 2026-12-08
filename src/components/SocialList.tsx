@@ -12,7 +12,7 @@ interface SocialListProps {
 export const SocialList: FC<SocialListProps> = ({ type, className }) => (
   <ul className={clsx(`social-list list-${type}`, className)}>
     <li className="list-inline-item">
-      <ExternalLink href="https://github.com/shlinkio/shlink" title="GitHub" aria-label="GitHub">
+      <ExternalLink href="https://github.com/getshlink/shlink" title="GitHub" aria-label="GitHub">
         <FontAwesomeIcon icon={faGithub} fixedWidth />
       </ExternalLink>
     </li>
