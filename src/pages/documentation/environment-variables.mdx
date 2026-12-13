@@ -154,6 +154,7 @@ There's a potential risk of breakage when updating Shlink, so make sure you move
 - `MERCURE_PUBLIC_HUB_URL`: The public URL of a mercure hub server to which Shlink will send updates. This URL will also be served to consumers that want to subscribe to those updates.
 - `MERCURE_INTERNAL_HUB_URL`: An internal URL for a mercure hub. Will be used only when publishing updates to mercure, and does not need to be public. If this is not provided but `MERCURE_PUBLIC_HUB_URL` was, the former one will be used to publish updates.
 - `MERCURE_JWT_SECRET`: The secret key that was provided to the mercure hub server, in order to be able to generate valid JWTs for publishing/subscribing to that server.
+- `MERCURE_VERSION` _(v5.2.0)_ : Tells Shlink the version of the mercure hub, to issue properly formatted JWTs and let clients know how to subscribe to the mercure hub. Values can be `stable` for mercure >=1.0, and `legacy` for mercure 0.*. Defaults to `legacy`.
 
 #### RabbitMQ integration
 
